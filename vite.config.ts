@@ -600,6 +600,8 @@ export default defineConfig({
             'resources/js/components/ui/*',
             'resources/js/routes/**',
             'resources/js/wayfinder/**',
+            // A standalone copy of the UI with its own package.json and tooling.
+            'ui-starter/**',
         ],
         options: {
             denyWarnings: true,
@@ -621,6 +623,7 @@ export default defineConfig({
             'public/**',
             'resources/js/components/ui/*',
             'resources/views/mail/*',
+            'ui-starter/**',
         ],
         sortTailwindcss: {
             functions: ['clsx', 'cn', 'cva'],

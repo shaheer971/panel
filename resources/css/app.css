@@ -8,6 +8,7 @@
 @source '../../storage/framework/views/*.php';
 @source '../../vendor/serveroshq/*/resources/js';
 @source not '../../vendor/serveroshq/*/resources/vendor';
+@source not '../../ui-starter';
 
 @custom-variant dark (&:is(.dark *));
 @custom-variant no-gpu (&:is(.no-gpu *));

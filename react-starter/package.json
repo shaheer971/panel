@@ -1,0 +1,12 @@
+{
+  "name": "react-ui-starter",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev:next": "npm run dev -w apps/next",
+    "dev:tanstack": "npm run dev -w apps/tanstack",
+    "build": "npm run build -w apps/next && npm run build -w apps/tanstack",
+    "types:check": "npm run types:check --workspaces --if-present"
+  }
+}

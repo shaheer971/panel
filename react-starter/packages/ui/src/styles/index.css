@@ -1,0 +1,5 @@
+/* One import for apps: fonts, tokens, utilities. Tailwind scans this package for classes. */
+@import './fonts.css';
+@import './app.css';
+
+@source '../';
